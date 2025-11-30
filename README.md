@@ -26,6 +26,4 @@ A lightweight Python app that fetches the **daily chess puzzle from Lichess**, r
 
 1. **Clone the repository** (or download the script):
 
-```bash
-git clone https://github.com/yourusername/ChessPuzzleFetcher.git
-cd ChessPuzzleFetcher
+
